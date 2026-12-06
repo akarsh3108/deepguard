@@ -1,0 +1,10 @@
+torch>=2.2
+timm>=1.0
+opencv-python>=4.8
+numpy
+scikit-learn
+scikit-image
+streamlit>=1.35
+altair
+pandas
+pytest
